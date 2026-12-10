@@ -7,7 +7,7 @@
   <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWVzOG41YjJsa2RwNHZnaHdodWZ2MTY0MDQ4NWVrMHM2d3U4anBqbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/efuh1hLg1H438esuwG/giphy.gif" width="120" alt="Coding Animation" />
 
   <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=950&color=EC4899&center=true&vCenter=true&width=560&lines=Informatics+Undergraduate+(Sem.+7)+@+UNPAM;Full-Stack+Web+Developer+(Laravel+/+React+/+MySQL);Mobile+App+Developer+(Kotlin+/+Flutter+/+Dart+/+Java);AI,+Machine+Learning+and+Data+Analytics;Cisco+CCNA+(SRWE)+and+Kredensial+Mikro+Grade+A" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=950&color=EC4899&center=true&vCenter=true&width=560&lines=Informatics+Undergraduate+(Sem.+7)+@+UNPAM;FullStack+Web+Developer+(Laravel+/+React+/+MySQL);Mobile+App+Developer+(Kotlin+/+Flutter+/+Dart+/+Java);AI,+Machine+Learning+and+Data+Analytics;Cisco+CCNA+(SRWE)+and+Kredensial+Mikro+Grade+A" alt="Typing SVG" />
   </p>
 
   <p>
